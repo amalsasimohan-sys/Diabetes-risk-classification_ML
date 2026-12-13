@@ -1,0 +1,27 @@
+Project Description – Diabetes Prediction Using Machine Learning
+
+In this project, we are developing a Diabetes Prediction System using Machine Learning to identify whether a person is diabetic or non-diabetic based on different medical and health-related attributes. The main aim is to analyze patient health data and build a classification model that can predict the possibility of diabetes.
+
+Initially, we perform Exploratory Data Analysis (EDA) to understand the dataset, examine its features, identify missing values and duplicate records, and visualize the relationships between different health attributes and diabetes. We also use correlation heatmaps, histograms, count plots, and boxplots to understand the data patterns.
+
+Next, we perform data preprocessing, which includes:
+- Outlier Detection and Removal: Using the Interquartile Range (IQR) method.
+- Label Encoding: Converting categorical data into numerical values.
+- Feature Scaling: Applying Min-Max Scaling to normalize numerical features.
+- Data Splitting: Dividing the dataset into 80% training data and 20% testing data.
+
+After preprocessing, we train and compare five different machine learning classification algorithms:
+
+1. Logistic Regression
+2. Decision Tree Classifier
+3. Random Forest Classifier
+4. K-Nearest Neighbors (KNN)
+5. Gaussian Naive Bayes
+
+Finally, we evaluate all five models using Accuracy, Precision, Recall, F1-Score, Confusion Matrix, and ROC-AUC curves. We also compare their accuracy and AUC scores to understand which algorithm performs better for this dataset. Additionally, we analyze feature importance using Decision Tree and Random Forest to identify which attributes contribute most to diabetes prediction.
+
+Main Objective
+
+The primary objective of this project is to develop a reliable machine learning classification model that can analyze patient health information, predict diabetes outcomes, compare different classification algorithms, and identify the model that provides the best predictive performance.
+
+In simple terms, we are using patient health data to train different machine learning algorithms, compare their performance, and determine which algorithm is most suitable for predicting diabetes.
